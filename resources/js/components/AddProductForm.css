@@ -1,0 +1,80 @@
+/* AddProductForm.css */
+
+.form-container {
+    max-width: 500px; /* Reduce max-width for a more compact form */
+    margin: 0 auto;
+    padding: 20px; /* Reduced padding for a smaller form */
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 22px; /* Slightly smaller font size */
+    margin-bottom: 15px;
+}
+
+/* Styling for form fields */
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 15px; /* Reduced margin for tighter spacing */
+}
+
+.form-input, .form-textarea, .form-file {
+    width: 95%;
+    padding: 8px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color .3s ease;
+}
+
+.form-input:focus, .form-textarea:focus, .form-file:focus {
+    border-color: #007bff;
+}
+
+/* Styling for the submit button */
+.form-button {
+    padding: 15px; /* Reduced padding for a more compact button */
+    background-color: #28a745;  /* Green color */
+    color: white;
+    font-size: 14px; /* Slightly smaller font size */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.form-button:hover {
+    background-color: #218838;  /* Darker green on hover */
+}
+
+/* Styling for text area */
+.form-textarea {
+    height: 28px; /* Reduced height for textarea */
+}
+
+/* Responsive styling */
+@media screen and (max-width: 768px) {
+    .form-container {
+        width: 90%;
+    }
+
+    .form-input, .form-textarea, .form-button, .form-file {
+        font-size: 13px;
+        padding: 8px; /* Reduced padding for smaller screens */
+    }
+}
